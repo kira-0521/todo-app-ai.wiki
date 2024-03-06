@@ -6,4 +6,4 @@
 4. `pscale shell todo-app-ai {branch}` でテーブル確認
 5. [Create a deploy request](https://planetscale.com/docs/prisma/prisma-quickstart#create-a-deploy-request)
 
-参考：https://github.com/kira-0521/todo-app-ai/issues/29
+https://github.com/kira-0521/todo-app-ai/issues/29
